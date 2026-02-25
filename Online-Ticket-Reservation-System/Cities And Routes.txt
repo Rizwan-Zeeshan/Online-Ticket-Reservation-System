@@ -1,0 +1,471 @@
+CREATE TABLE cities (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE routes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    city1_id INT NOT NULL,
+    city2_id INT NOT NULL,
+    distance INT NOT NULL,
+    FOREIGN KEY (city1_id) REFERENCES cities(id),
+    FOREIGN KEY (city2_id) REFERENCES cities(id)
+);
+
+
+
+INSERT INTO Cities (name) VALUES ('Karachi');
+INSERT INTO Cities (name) VALUES ('Lahore');
+INSERT INTO Cities (name) VALUES ('Islamabad');
+INSERT INTO Cities (name) VALUES ('Peshawar');
+INSERT INTO Cities (name) VALUES ('Quetta');
+INSERT INTO Cities (name) VALUES ('Faisalabad');
+INSERT INTO Cities (name) VALUES ('Rawalpindi');
+INSERT INTO Cities (name) VALUES ('Multan');
+INSERT INTO Cities (name) VALUES ('Sialkot');
+INSERT INTO Cities (name) VALUES ('Gujranwala');
+INSERT INTO Cities (name) VALUES ('Bahawalpur');
+INSERT INTO Cities (name) VALUES ('Sargodha');
+INSERT INTO Cities (name) VALUES ('Dera Ghazi Khan');
+INSERT INTO Cities (name) VALUES ('Murree');
+INSERT INTO Cities (name) VALUES ('Gilgit');
+INSERT INTO Cities (name) VALUES ('Skardu');
+INSERT INTO Cities (name) VALUES ('Mardan');
+INSERT INTO Cities (name) VALUES ('Sahiwal');
+INSERT INTO Cities (name) VALUES ('Chiniot');
+INSERT INTO Cities (name) VALUES ('Kasur');
+INSERT INTO Cities (name) VALUES ('Hafizabad');
+INSERT INTO Cities (name) VALUES ('Nawabshah');
+INSERT INTO Cities (name) VALUES ('Fateh Jang');
+INSERT INTO Cities (name) VALUES ('Turbat');
+INSERT INTO Cities (name) VALUES ('Khuzdar');
+INSERT INTO Cities (name) VALUES ('Larkana');
+INSERT INTO Cities (name) VALUES ('Mirpur Khas');
+INSERT INTO Cities (name) VALUES ('Zhob');
+INSERT INTO Cities (name) VALUES ('Sukkur');
+INSERT INTO Cities (name) VALUES ('Jhelum');
+INSERT INTO Cities (name) VALUES ('Attock');
+INSERT INTO Cities (name) VALUES ('Bannu');
+INSERT INTO Cities (name) VALUES ('Hangu');
+INSERT INTO Cities (name) VALUES ('Kohat');
+INSERT INTO Cities (name) VALUES ('Abbottabad');
+INSERT INTO Cities (name) VALUES ('Batkhela');
+INSERT INTO Cities (name) VALUES ('Chaman');
+INSERT INTO Cities (name) VALUES ('Tando Adam');
+INSERT INTO Cities (name) VALUES ('Mithi');
+INSERT INTO Cities (name) VALUES ('Dera Ismail Khan');
+INSERT INTO Cities (name) VALUES ('Chitral');
+INSERT INTO Cities (name) VALUES ('Bajaur');
+INSERT INTO Cities (name) VALUES ('Layyah');
+INSERT INTO Cities (name) VALUES ('Dadu');
+INSERT INTO Cities (name) VALUES ('Mianwali');
+INSERT INTO Cities (name) VALUES ('Rohri');
+INSERT INTO Cities (name) VALUES ('Gawadar');
+INSERT INTO Cities (name) VALUES ('Karak');
+
+
+
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Karachi'), (SELECT id FROM Cities WHERE name = 'Lahore'), 120);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Lahore'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 275);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Islamabad'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 200);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Karachi'), (SELECT id FROM Cities WHERE name = 'Quetta'), 650);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Faisalabad'), (SELECT id FROM Cities WHERE name = 'Lahore'), 120);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Rawalpindi'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 15);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Multan'), (SELECT id FROM Cities WHERE name = 'Faisalabad'), 180);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sialkot'), (SELECT id FROM Cities WHERE name = 'Gujranwala'), 50);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Bahawalpur'), (SELECT id FROM Cities WHERE name = 'Multan'), 250);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sargodha'), (SELECT id FROM Cities WHERE name = 'Faisalabad'), 130);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Dera Ghazi Khan'), (SELECT id FROM Cities WHERE name = 'Multan'), 120);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Murree'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 60);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Gilgit'), (SELECT id FROM Cities WHERE name = 'Skardu'), 200);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Skardu'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 300);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Mardan'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 40);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sahiwal'), (SELECT id FROM Cities WHERE name = 'Faisalabad'), 90);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Chiniot'), (SELECT id FROM Cities WHERE name = 'Sialkot'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Kasur'), (SELECT id FROM Cities WHERE name = 'Lahore'), 70);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Hafizabad'), (SELECT id FROM Cities WHERE name = 'Gujranwala'), 80);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Nawabshah'), (SELECT id FROM Cities WHERE name = 'Karachi'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Fateh Jang'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 50);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Turbat'), (SELECT id FROM Cities WHERE name = 'Quetta'), 400);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Khuzdar'), (SELECT id FROM Cities WHERE name = 'Quetta'), 250);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Larkana'), (SELECT id FROM Cities WHERE name = 'Karachi'), 350);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Mirpur Khas'), (SELECT id FROM Cities WHERE name = 'Hyderabad'), 60);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Zhob'), (SELECT id FROM Cities WHERE name = 'Quetta'), 250);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sukkur'), (SELECT id FROM Cities WHERE name = 'Karachi'), 350);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Jhelum'), (SELECT id FROM Cities WHERE name = 'Rawalpindi'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Attock'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 70);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Bannu'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 120);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Hangu'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Kohat'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 100);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Abbottabad'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 160);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Batkhela'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 130);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Chaman'), (SELECT id FROM Cities WHERE name = 'Quetta'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Tando Adam'), (SELECT id FROM Cities WHERE name = 'Hyderabad'), 60);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Mithi'), (SELECT id FROM Cities WHERE name = 'Karachi'), 380);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Dera Ismail Khan'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 220);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Chitral'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 340);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Bajaur'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 90);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Layyah'), (SELECT id FROM Cities WHERE name = 'Faisalabad'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Dadu'), (SELECT id FROM Cities WHERE name = 'Karachi'), 350);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Mianwali'), (SELECT id FROM Cities WHERE name = 'Sargodha'), 180);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Rohri'), (SELECT id FROM Cities WHERE name = 'Sukkur'), 30);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Gawadar'), (SELECT id FROM Cities WHERE name = 'Quetta'), 300);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Karak'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 220);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Karachi'), (SELECT id FROM Cities WHERE name = 'Lahore'), 120);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Karachi'), (SELECT id FROM Cities WHERE name = 'Hyderabad'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Hyderabad'), (SELECT id FROM Cities WHERE name = 'Sukkur'), 240);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Karachi'), (SELECT id FROM Cities WHERE name = 'Sukkur'), 300);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Karachi'), (SELECT id FROM Cities WHERE name = 'Larkana'), 360);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Lahore'), (SELECT id FROM Cities WHERE name = 'Sialkot'), 130);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Lahore'), (SELECT id FROM Cities WHERE name = 'Multan'), 230);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Lahore'), (SELECT id FROM Cities WHERE name = 'Faisalabad'), 120);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Rawalpindi'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 15);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Islamabad'), (SELECT id FROM Cities WHERE name = 'Muzaffarabad'), 70);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Peshawar'), (SELECT id FROM Cities WHERE name = 'Mardan'), 40);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Peshawar'), (SELECT id FROM Cities WHERE name = 'Kohat'), 100);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Peshawar'), (SELECT id FROM Cities WHERE name = 'Dera Ismail Khan'), 250);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Quetta'), (SELECT id FROM Cities WHERE name = 'Khuzdar'), 200);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Quetta'), (SELECT id FROM Cities WHERE name = 'Gwadar'), 350);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Quetta'), (SELECT id FROM Cities WHERE name = 'Zhob'), 300);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Rawalpindi'), (SELECT id FROM Cities WHERE name = 'Murree'), 60);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Faisalabad'), (SELECT id FROM Cities WHERE name = 'Sahiwal'), 90);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Faisalabad'), (SELECT id FROM Cities WHERE name = 'Gujranwala'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Faisalabad'), (SELECT id FROM Cities WHERE name = 'Sargodha'), 100);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sialkot'), (SELECT id FROM Cities WHERE name = 'Gujranwala'), 50);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Gujranwala'), (SELECT id FROM Cities WHERE name = 'Lahore'), 120);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Multan'), (SELECT id FROM Cities WHERE name = 'Bahawalpur'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Multan'), (SELECT id FROM Cities WHERE name = 'Dera Ghazi Khan'), 200);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sargodha'), (SELECT id FROM Cities WHERE name = 'Jhelum'), 110);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Fateh Jang'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 50);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Khuzdar'), (SELECT id FROM Cities WHERE name = 'Quetta'), 250);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Mardan'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 40);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Gilgit'), (SELECT id FROM Cities WHERE name = 'Skardu'), 200);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Skardu'), (SELECT id FROM Cities WHERE name = 'Gilgit'), 200);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Chitral'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 350);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Abbottabad'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 160);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Bajaur'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 100);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Mianwali'), (SELECT id FROM Cities WHERE name = 'Sargodha'), 180);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Dera Ismail Khan'), (SELECT id FROM Cities WHERE name = 'Peshawar'), 220);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Layyah'), (SELECT id FROM Cities WHERE name = 'Faisalabad'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Dadu'), (SELECT id FROM Cities WHERE name = 'Karachi'), 350);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Mirpur Khas'), (SELECT id FROM Cities WHERE name = 'Hyderabad'), 60);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Turbat'), (SELECT id FROM Cities WHERE name = 'Quetta'), 400);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Chaman'), (SELECT id FROM Cities WHERE name = 'Quetta'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Zhob'), (SELECT id FROM Cities WHERE name = 'Quetta'), 250);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sukkur'), (SELECT id FROM Cities WHERE name = 'Karachi'), 350);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sialkot'), (SELECT id FROM Cities WHERE name = 'Lahore'), 120);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Jhelum'), (SELECT id FROM Cities WHERE name = 'Rawalpindi'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Karachi'), (SELECT id FROM Cities WHERE name = 'Multan'), 370);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Karachi'), (SELECT id FROM Cities WHERE name = 'Sukkur'), 300);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Karachi'), (SELECT id FROM Cities WHERE name = 'Gujranwala'), 530);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Karachi'), (SELECT id FROM Cities WHERE name = 'Faisalabad'), 460);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Lahore'), (SELECT id FROM Cities WHERE name = 'Karachi'), 1200);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Lahore'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 270);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Islamabad'), (SELECT id FROM Cities WHERE name = 'Rawalpindi'), 20);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Islamabad'), (SELECT id FROM Cities WHERE name = 'Lahore'), 270);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Peshawar'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 170);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Peshawar'), (SELECT id FROM Cities WHERE name = 'Chitral'), 380);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Peshawar'), (SELECT id FROM Cities WHERE name = 'Dera Ismail Khan'), 250);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Peshawar'), (SELECT id FROM Cities WHERE name = 'Mardan'), 40);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Quetta'), (SELECT id FROM Cities WHERE name = 'Karachi'), 700);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Quetta'), (SELECT id FROM Cities WHERE name = 'Lahore'), 650);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Quetta'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 590);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Faisalabad'), (SELECT id FROM Cities WHERE name = 'Lahore'), 120);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Faisalabad'), (SELECT id FROM Cities WHERE name = 'Sargodha'), 130);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Faisalabad'), (SELECT id FROM Cities WHERE name = 'Rawalpindi'), 290);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Multan'), (SELECT id FROM Cities WHERE name = 'Bahawalpur'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Multan'), (SELECT id FROM Cities WHERE name = 'Lahore'), 300);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Multan'), (SELECT id FROM Cities WHERE name = 'Dera Ghazi Khan'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Multan'), (SELECT id FROM Cities WHERE name = 'Sahiwal'), 130);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Rawalpindi'), (SELECT id FROM Cities WHERE name = 'Islamabad'), 20);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Rawalpindi'), (SELECT id FROM Cities WHERE name = 'Lahore'), 290);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Rawalpindi'), (SELECT id FROM Cities WHERE name = 'Sargodha'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sialkot'), (SELECT id FROM Cities WHERE name = 'Gujranwala'), 50);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sialkot'), (SELECT id FROM Cities WHERE name = 'Lahore'), 130);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sialkot'), (SELECT id FROM Cities WHERE name = 'Rawalpindi'), 220);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Gujranwala'), (SELECT id FROM Cities WHERE name = 'Lahore'), 120);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Gujranwala'), (SELECT id FROM Cities WHERE name = 'Sialkot'), 50);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Gujranwala'), (SELECT id FROM Cities WHERE name = 'Rawalpindi'), 170);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Gujranwala'), (SELECT id FROM Cities WHERE name = 'Faisalabad'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sargodha'), (SELECT id FROM Cities WHERE name = 'Faisalabad'), 120);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sargodha'), (SELECT id FROM Cities WHERE name = 'Sialkot'), 140);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Sargodha'), (SELECT id FROM Cities WHERE name = 'Rawalpindi'), 170);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Layyah'), (SELECT id FROM Cities WHERE name = 'Faisalabad'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Layyah'), (SELECT id FROM Cities WHERE name = 'Multan'), 180);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Dera Ghazi Khan'), (SELECT id FROM Cities WHERE name = 'Multan'), 180);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Bahawalpur'), (SELECT id FROM Cities WHERE name = 'Multan'), 150);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Bahawalpur'), (SELECT id FROM Cities WHERE name = 'Faisalabad'), 320);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Turbat'), (SELECT id FROM Cities WHERE name = 'Quetta'), 400);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Gwadar'), (SELECT id FROM Cities WHERE name = 'Quetta'), 350);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Skardu'), (SELECT id FROM Cities WHERE name = 'Gilgit'), 200);
+
+INSERT INTO Routes (city1_id, city2_id, distance) 
+VALUES ((SELECT id FROM Cities WHERE name = 'Skardu'), (SELECT id FROM Cities WHERE name = 'Rawalpindi'), 500);
+
+

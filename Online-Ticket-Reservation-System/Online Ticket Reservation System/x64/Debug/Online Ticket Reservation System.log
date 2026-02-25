@@ -1,0 +1,51 @@
+﻿  Admin.cpp
+  Online Ticket Reservation System.cpp
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(122,65): warning C4267: 'argument': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(132,52): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(136,53): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(140,56): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(144,58): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(148,58): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(194,55): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(250,51): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(259,54): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(268,56): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(277,56): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(307,50): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(311,86): warning C4267: 'argument': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(339,65): warning C4267: 'argument': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Buses.h(349,52): warning C4267: '=': conversion from 'size_t' to 'unsigned long', possible loss of data
+  (compiling source file 'Online%20Ticket%20Reservation%20System.cpp')
+  
+C:\Users\M Ahmad Computers\source\repos\Online-Ticket-Reservation-System\Online Ticket Reservation System\Online Ticket Reservation System.cpp(20,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  User.cpp
+  Generating Code...
+  Online Ticket Reservation System.vcxproj -> C:\Users\M Ahmad Computers\Source\Repos\Online-Ticket-Reservation-System\x64\Debug\Online Ticket Reservation System.exe
